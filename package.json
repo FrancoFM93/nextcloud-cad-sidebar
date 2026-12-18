@@ -1,0 +1,12 @@
+{
+  "name":"nextcloud-cad-sidebar",
+  "version":"0.2.0",
+  "private":true,
+  "type":"module",
+  "license":"AGPL-3.0-or-later",
+  "author":"FrancoFM93",
+  "engines":{"node":">=24"},
+  "scripts":{"build":"vite build","test":"node --test tests/*.test.js","package":"npm run build && bash scripts/package.sh"},
+  "dependencies":{"@nextcloud/auth":"2.6.0","@nextcloud/files":"4.2.1","@nextcloud/router":"3.2.0"},
+  "devDependencies":{"vite":"8.4.4"}
+}

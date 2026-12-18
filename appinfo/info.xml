@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<info>
+  <id>cad_sidebar_preview</id>
+  <name>CAD Sidebar Preview</name>
+  <summary>Lightweight read-only CAD previews in Files</summary>
+  <description>Inspect selected DXF, DWG, LXDS and IPT files without opening a full CAD editor.</description>
+  <version>0.2.0</version>
+  <licence>agpl</licence>
+  <author>FrancoFM93</author>
+  <namespace>CadSidebarPreview</namespace>
+  <category>files</category>
+  <website>https://github.com/FrancoFM93/nextcloud-cad-sidebar</website>
+  <bugs>https://github.com/FrancoFM93/nextcloud-cad-sidebar/issues</bugs>
+  <repository type="git">https://github.com/FrancoFM93/nextcloud-cad-sidebar.git</repository>
+  <dependencies><nextcloud min-version="35" max-version="35"/></dependencies>
+</info>
